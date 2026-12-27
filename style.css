@@ -199,6 +199,10 @@ h1, h2, p {
   margin-right: 10px;
 }
 
+.detail-label.accent-label {
+  color: var(--colour-accent);
+}
+
 /* 5. Section headings and publications */
 .section-title {
   margin: 0;
