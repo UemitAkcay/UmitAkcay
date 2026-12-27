@@ -1,0 +1,272 @@
+/* Ümit Akçay | Personal website
+   Change design values in :root first. The HTML holds the content. */
+
+/* 1. Design settings */
+:root {
+  /* Colour palette */
+  --colour-background: #F7F4EE;
+  --colour-text: #1E1E1E;
+  --colour-link: #1F4E79;
+  --colour-accent: #B8500F;
+  --colour-muted: #6B665C;
+  --colour-divider: #CFC9BC;
+  --colour-nav: #2A2A2A;
+  --colour-academic-title: #3D3A34;
+  --colour-reference-number: #7A7468;
+
+  /* Typography */
+  --font-serif: 'Newsreader', Georgia, serif;
+  --font-sans: 'IBM Plex Sans', sans-serif;
+  --size-body: 19px;
+  --size-site-title: 48px;
+  --size-academic-title: 21px;
+  --size-section-title: 30px;
+  --size-publication: 17px;
+  --size-detail: 17px;
+  --size-writing: 18px;
+  --size-contact: 18px;
+  --size-secondary: 14px;
+  --size-label: 12px;
+  --size-nav: 13px;
+  --size-profile-link: 15px;
+  --size-reference-number: 13px;
+
+  /* Layout */
+  --content-width: 720px;
+  --page-padding: 24px;
+  --page-bottom-padding: 72px;
+  --section-gap: 48px;
+  --portrait-width: 150px;
+  --portrait-ratio: 4 / 5;
+  --profile-header-gap: 28px;
+}
+
+/* 2. Global page and links */
+body {
+  margin: 0;
+  background: var(--colour-background);
+}
+
+a {
+  color: var(--colour-link);
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  color: var(--colour-accent);
+}
+
+h1, h2, p {
+  text-wrap: balance;
+}
+
+.site-frame {
+  background: var(--colour-background);
+  color: var(--colour-text);
+  font-family: var(--font-serif);
+  font-size: var(--size-body);
+  line-height: 1.6;
+}
+
+.page-shell {
+  max-width: var(--content-width);
+  margin: 0 auto;
+  padding: 0 var(--page-padding) var(--page-bottom-padding);
+  display: flex;
+  flex-direction: column;
+  gap: var(--section-gap);
+}
+
+/* 3. Navigation */
+.site-header {
+  padding-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 24px;
+  border-bottom: 1px solid var(--colour-text);
+  padding-bottom: 6px;
+}
+
+.nv {
+  font: 500 var(--size-nav)/1 var(--font-sans);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--colour-nav);
+  text-decoration: none;
+  padding: 12px 2px;
+  display: inline-block;
+}
+
+.nv:hover {
+  color: var(--colour-accent);
+}
+
+/* 4. About and research summary */
+.about-section {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.profile-header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--profile-header-gap);
+  align-items: flex-start;
+}
+
+.portrait {
+  flex: 0 0 var(--portrait-width);
+  width: var(--portrait-width);
+  aspect-ratio: var(--portrait-ratio);
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+  max-width: 100%;
+}
+
+.profile-heading {
+  flex: 1 1 380px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.site-title {
+  margin: 0;
+  font-weight: 500;
+  font-size: var(--size-site-title);
+  line-height: 1.08;
+  letter-spacing: -0.01em;
+}
+
+.academic-title {
+  font-style: italic;
+  font-size: var(--size-academic-title);
+  color: var(--colour-academic-title);
+}
+
+.affiliation {
+  font-family: var(--font-sans);
+  font-size: var(--size-secondary);
+  color: var(--colour-muted);
+  padding-top: 4px;
+}
+
+.research-summary {
+  border-top: 1px solid var(--colour-divider);
+  border-bottom: 1px solid var(--colour-divider);
+  padding: 20px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.research-label {
+  font-family: var(--font-sans);
+  font-size: var(--size-label);
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--colour-accent);
+}
+
+.summary-text {
+  margin: 0;
+}
+
+.profile-details {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: var(--size-detail);
+}
+
+.detail-label {
+  font-family: var(--font-sans);
+  font-size: var(--size-label);
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--colour-muted);
+  margin-right: 10px;
+}
+
+/* 5. Section headings and publications */
+.section-title {
+  margin: 0;
+  font-weight: 500;
+  font-size: var(--size-section-title);
+  border-bottom: 1px solid var(--colour-text);
+  padding-bottom: 8px;
+}
+
+.publications-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.publication-list {
+  display: flex;
+  flex-direction: column;
+  font-size: var(--size-publication);
+  line-height: 1.5;
+}
+
+.ref {
+  display: flex;
+  gap: 16px;
+  padding: 10px 0;
+}
+
+.ref span.n {
+  flex: 0 0 28px;
+  font-family: var(--font-sans);
+  font-size: var(--size-reference-number);
+  color: var(--colour-reference-number);
+  padding-top: 5px;
+  font-variant-numeric: tabular-nums;
+}
+
+.publication-footer {
+  font-family: var(--font-sans);
+  font-size: var(--size-secondary);
+  color: var(--colour-muted);
+  padding-top: 8px;
+}
+
+/* 6. Public writing, profiles and contact */
+.standard-section {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.writing-text {
+  margin: 0;
+  font-size: var(--size-writing);
+}
+
+.profile-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 6px 24px;
+  font-family: var(--font-sans);
+  font-size: var(--size-profile-link);
+}
+
+.profile-link {
+  padding: 6px 0;
+}
+
+.contact-details {
+  font-size: var(--size-contact);
+}
